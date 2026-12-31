@@ -4,7 +4,7 @@ WingZ is a VR bird game for Meta Quest that is still being made. This page holds
 
 ## Download
 
-- The game: [wingz.apk](https://github.com/PEEKYPAUL/wingz-releases/raw/main/wingz.apk)
+- The game: [wingz.apk](https://github.com/PEEKYPAUL/wingz-releases/releases/latest/download/wingz.apk) (the newest build, from the [releases](https://github.com/PEEKYPAUL/wingz-releases/releases))
 - Which version that is: [version.txt](https://github.com/PEEKYPAUL/wingz-releases/blob/main/version.txt)
 
 It is an early test build for friends of the people making it. Expect rough edges.
@@ -15,7 +15,7 @@ The file is an Android package (APK) for Meta Quest 2, Quest 3 and Quest 3S. It 
 
 ## Updating
 
-When a newer build is put here, `version.txt` changes. Download `wingz.apk` again and install it over the old one.
+When a newer build is out, `version.txt` changes, and the sign in the game has an UPDATE key that fetches it. Or download `wingz.apk` again and install it over the old one. (The `wingz.apk` that lies in this page itself is an older build. It is there so that very old versions can update; use the link above.)
 
 ## Notices for parts made by others
 
@@ -129,4 +129,32 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+```
+
+### rustrict (the words that cannot be used in a name, from build 0.15.0)
+
+The game holds a scrambled list made from the word files of the project [rustrict](https://github.com/finnbear/rustrict).
+
+```
+MIT License
+
+Copyright (c) 2021 Finn Bear
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
